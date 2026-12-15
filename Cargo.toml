@@ -1,0 +1,18 @@
+[package]
+name = "ara603"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 603 Ponte de Mensagens — caixa única de vários canais, local e sem crates externas"
+license = "MIT"
+
+[lib]
+name = "ara603"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara603"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
