@@ -1,0 +1,8 @@
+{"id":"e1","canal":"email","remetente":"financeiro@empresa.com","assunto":"Fatura de dezembro","texto":"A fatura vence hoje, pagamento pelo boleto token=segredo123","quando":"2026-12-15T08:10","lida":false}
+{"id":"w1","canal":"whatsapp","remetente":"Mãe","texto":"Almoço domingo ao meio-dia, traz a sobremesa!","quando":"2026-12-15T08:42","lida":false}
+{"id":"t1","canal":"telegram","remetente":"Equipe ARA","texto":"URGENTE: reunião movida para hoje às 14h","quando":"2026-12-15T09:05","lida":false}
+{"id":"s1","canal":"sms","remetente":"Banco","texto":"Código de confirmação enviado, ligue 0800-1234-5678 se não foi você","quando":"2026-12-15T09:20","lida":true}
+{"id":"e2","canal":"email","remetente":"loja@exemplo.com","assunto":"Promoção imperdível","texto":"Promoção de fim de ano, só hoje!","quando":"2026-12-15T07:30","lida":false}
+{"id":"w1","canal":"whatsapp","remetente":"Mãe","texto":"Almoço domingo ao meio-dia, traz a sobremesa!","quando":"2026-12-15T08:42","lida":false}
+{"id":"k1","canal":"slack","remetente":"ana@empresa.com","texto":"Obrigado pela revisão, prazo cumprido","quando":"2026-12-15T10:01","lida":true}
+{"id":"c1","canal":"chat","remetente":"Suporte","texto":"Seu chamado foi atualizado, resposta amanhã","quando":"2026-12-15T10:15","lida":false}
